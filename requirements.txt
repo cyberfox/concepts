@@ -1,0 +1,7 @@
+# Core dependencies (lightweight, no GPU)
+numpy
+scikit-learn
+hdbscan
+
+# Optional: for better semantic embeddings (heavier, needs PyTorch)
+sentence-transformers

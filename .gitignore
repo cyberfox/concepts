@@ -1,0 +1,5 @@
+*.gguf
+*.npy
+*.zip
+chat-cache*.json
+__pycache__/
